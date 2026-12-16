@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Mac Display Receiver
+Comment=Use this computer as an extra monitor for a Mac
+Exec=macdisplay-receiver
+Icon=macdisplay-receiver
+Categories=Network;RemoteAccess;

@@ -1,0 +1,6 @@
+# A clean Ubuntu desktop-like machine for testing the packaged receiver.
+ARG BASE=ubuntu:24.04
+FROM ${BASE}
+RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+    xvfb openbox xdotool x11-utils imagemagick libgl1-mesa-dri libgl1 libegl1 libva2 libva-drm2 libdrm2 python3-zeroconf iproute2 iptables ca-certificates \
+    libxext6 libxcursor1 libxi6 libxrandr2 libxss1 libxfixes3 libxkbcommon0 && rm -rf /var/lib/apt/lists/*

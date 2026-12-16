@@ -1,0 +1,16 @@
+:root { color-scheme: dark; font: 16px/1.5 system-ui, sans-serif; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; height: 100vh; background: #000; color: #eee; overflow: hidden; }
+body.idle { cursor: none; }
+video { position: fixed; inset: 0; width: 100vw; height: 100vh; object-fit: contain; background: #000; }
+#panel { position: fixed; inset: 0; margin: auto; width: 22rem; max-width: 92vw; height: fit-content; padding: 2rem; background: #1b1c20; border-radius: 12px; text-align: center; }
+h1 { margin: 0 0 .5rem; font-size: 1.3rem; }
+label { display: block; margin-top: 1rem; }
+input { width: 100%; margin: .5rem 0 1rem; padding: .5rem; font: 2rem ui-monospace, monospace; letter-spacing: .4rem; text-align: center; color: #fff; background: #0d0e10; border: 1px solid #555; border-radius: 8px; }
+button { padding: .5rem 1rem; font: inherit; color: #fff; background: #2f6fdb; border: 0; border-radius: 8px; cursor: pointer; }
+button:focus-visible, input:focus-visible { outline: 2px solid #9cc2ff; outline-offset: 2px; }
+#controls { position: fixed; left: 50%; bottom: 1.5rem; transform: translateX(-50%); display: flex; gap: .75rem; align-items: center; padding: .6rem .9rem; background: #1b1c20ee; border-radius: 12px; transition: opacity .2s; }
+#controls button:not(#fullscreen) { background: #3a3c44; }
+body.idle #controls, :fullscreen #controls { opacity: 0; pointer-events: none; }
+#stats { position: fixed; top: 0; left: 0; margin: 0; padding: .6rem .9rem; font: 13px/1.45 ui-monospace, monospace; background: #000b; pointer-events: none; }

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f7dff"/><stop offset="1" stop-color="#2a2fb8"/></linearGradient>
+<linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2352"/><stop offset="1" stop-color="#11163a"/></linearGradient>
+</defs>
+<rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+<rect x="186" y="392" width="300" height="208" rx="22" fill="#e8eeff"/>
+<rect x="202" y="408" width="268" height="176" rx="10" fill="url(#scr)"/>
+<path d="M160 612h352v10a22 22 0 0 1-22 22H182a22 22 0 0 1-22-22z" fill="#c3d0ff"/>
+<rect x="650" y="640" width="72" height="52" fill="#c3d0ff"/>
+<rect x="596" y="682" width="180" height="26" rx="13" fill="#e8eeff"/>
+<rect x="516" y="332" width="340" height="312" rx="26" fill="#e8eeff"/>
+<rect x="534" y="350" width="304" height="276" rx="12" fill="url(#scr)"/>
+<rect x="352" y="428" width="336" height="136" rx="18" fill="#ffffff"/>
+<path d="M352 446a18 18 0 0 1 18-18h300a18 18 0 0 1 18 18v20H352z" fill="#ffb02e"/>
+<rect x="378" y="490" width="216" height="16" rx="8" fill="#9aa8dc"/>
+<rect x="378" y="522" width="140" height="16" rx="8" fill="#c9d2f2"/>
+</svg>
